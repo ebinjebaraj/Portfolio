@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebin Jebaraj-Portfolio</title>
+
+    <!-- Lucide Icons CDN (NEW) -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+
+    <script>
+        (function(){
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'light') {
+                    document.documentElement.classList.add('light-mode');
+                }
+            } catch(e){}
+        })();
+    </script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="nav-container">
+       <div class="nav-logo">
+    <span class="logo-icon">
+        <i class="fa-solid fa-code"></i>
+
+    </span>
+    <span>Ebinfolio</span>
+</div>
+
+
+
+
+
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#activities" class="nav-link">Professional Activities</a></li>
+            <li><a href="#skills" class="nav-link">Technical Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#certifications" class="nav-link">Certifications</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Theme toggle -->
+        <button id="theme-toggle" class="theme-toggle-btn">
+            <span class="toggle-circle"></span>
+            <span class="theme-icon sun-icon"><i data-lucide="sun"></i></span>
+            <span class="theme-icon moon-icon"><i data-lucide="moon"></i></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hexagon-wrapper">
+            <div class="hexagon">
+                <img src="profile-img.jpeg" alt="Ebin Jebaraj" class="profile-img">
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Ebin Jebaraj</span></h1>
+            <p class="subtitle">Software Engineer</p>
+
+            <!-- Resume Download -->
+           <a 
+    href="Ebin_Jebaraj_Resume.pdf"
+   class="download-btn">
+    DOWNLOAD RESUME
+</a>
+
+
+            <!-- Social Icons -->
+            <div class="hero-socials">
+    <a href="mailto:ebinjebaraj2010@gmail.com" aria-label="Email">
+        <i data-lucide="mail"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/ebinjebaraj2010/" target="_blank" aria-label="LinkedIn">
+        <i data-lucide="linkedin"></i>
+    </a>
+
+    <a href="https://github.com/ebinjebaraj" target="_blank" aria-label="GitHub">
+        <i data-lucide="github"></i>
+    </a>
+</div>
+
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- About Section -->
+<section id="about" class="about-section">
+    <div class="container">
+        <h2>About Me</h2>
+
+        <!-- About Box -->
+        <div class="about-content">
+            <p>
+                I am a passionate and dedicated <strong>Software Engineer</strong> with a strong interest in
+                building modern, user-friendly, and efficient web applications. I enjoy transforming ideas
+                into real-world solutions using clean code and intuitive design.
+            </p>
+
+            <p>
+                My core skills include <strong>HTML, CSS, JavaScript, Java, SQL</strong>, and modern
+                frameworks like <strong>React</strong>. I also have hands-on experience in backend logic,
+                database management, and integrating APIs to create complete full-stack applications.
+            </p>
+
+            <p>
+                I have worked on multiple academic and personal projects such as
+                <strong>Smart Attendance Systems, Flood Detection Dashboards, Railway Ticket Booking Systems</strong>,
+                and AI-based applications. These projects helped me strengthen my problem-solving skills and
+                practical knowledge.
+            </p>
+
+            <p>
+                I am always eager to learn new technologies, improve my skills, and adapt to industry trends.
+                My goal is to contribute to impactful projects, grow as a professional developer, and deliver
+                high-quality software solutions.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<!-- Professional Activities -->
+<section id="activities" class="activities-section">
+    <div class="container">
+        <h2>Professional Activities</h2>
+
+        <div class="activities-grid">
+
+            <!-- EDUCATION -->
+            <div class="activity-card">
+                <span class="activity-icon">
+    <img
+        src="https://cdn-icons-png.flaticon.com/512/3135/3135768.png"
+        alt="Education"
+        class="activity-img"
+    >
+</span>
+
+                <h3>Education</h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <strong>B.E. Computer Science and Engineering</strong>
+                        <em>Francis Xavier Engineering College, Tirunelveli</em>
+                        <span>2023 – 2027 | CGPA: 8.00</span>
+                    </div>
+
+                    <div class="timeline-item">
+                        <strong>HSC – Class XII</strong>
+                        <em>Vivekananda Vidhyashram Matric Hr Sec School</em>
+                        <span>2023 | Percentage: 83%</span>
+                    </div>
+
+                    <div class="timeline-item">
+                        <strong>SSLC – Class X</strong>
+                        <em>Saratha Matriculation School</em>
+                        <span>2021 | Percentage: 80%</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- INTERNSHIPS -->
+<div class="activity-card">
+    <span class="activity-icon">
+    <img
+        src="https://cdn-icons-png.flaticon.com/512/3281/3281306.png"
+        alt="Internships"
+        class="activity-img"
+    >
+</span>
+
+    <h3>Internships</h3>
+
+    <div class="timeline">
+
+        <!-- Internship 0 (NEW - ADDED ABOVE) -->
+        <div class="timeline-item">
+            <strong>AI with Deep Learning Intern</strong>
+            <em>Edge Matrix Corporation</em>
+            <span>Dec 2025 – Jan 2026</span>
+
+            <ul class="activity-points">
+                <li>Learned core concepts of Artificial Intelligence and Deep Learning, including model training and evaluation</li>
+                <li>Gained hands-on experience working with deep learning models for real-world data analysis and problem solving</li>
+            </ul>
+
+            <a href="certificates/edge-matrix-ai.pdf"
+               target="_blank"
+               class="view-cert-btn">
+                View Certificate
+            </a>
+        </div>
+
+        <!-- Internship 1 -->
+        <div class="timeline-item">
+            <strong>Web Development Intern</strong>
+            <em>ProCubiz Infotech Pvt Ltd</em>
+            <span>June 2025</span>
+
+            <ul class="activity-points">
+                <li>Designed web pages using HTML, CSS, and JavaScript</li>
+                <li>Improved website layout and user experience</li>
+            </ul>
+
+            <a href="certificates/procubiz-web.pdf"
+               target="_blank"
+               class="view-cert-btn">
+                View Certificate
+            </a>
+        </div>
+
+        <!-- Internship 2 -->
+        <div class="timeline-item">
+            <strong>UI/UX Design Intern</strong>
+            <em>Icanio Technologies</em>
+            <span>June 2024 – July 2024</span>
+
+            <ul class="activity-points">
+                <li>Designed user-friendly web & mobile interfaces</li>
+                <li>Learned layout, color theory, typography & accessibility</li>
+            </ul>
+
+            <a href="certificates/icanio-uiux.pdf"
+               target="_blank"
+               class="view-cert-btn">
+                View Certificate
+            </a>
+        </div>
+
+    </div>
+</div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills-section">
+    <div class="container">
+        <h2>Technical Skills</h2>
+
+        <h3 class="skills-subtitle">Skills</h3>
+        <div class="skills-scroll">
+
+            <!-- HTML -->
+            <div class="skill-card" data-percent="90">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" class="skill-img">
+                <h4>HTML</h4>
+                <div class="skill-bar"><div class="skill-progress"></div></div>
+                <span class="skill-percent">90%</span>
+            </div>
+
+            <!-- CSS -->
+            <div class="skill-card" data-percent="85">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" class="skill-img">
+                <h4>CSS</h4>
+                <div class="skill-bar"><div class="skill-progress"></div></div>
+                <span class="skill-percent">85%</span>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="skill-card" data-percent="80">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="skill-img">
+                <h4>JavaScript</h4>
+                <div class="skill-bar"><div class="skill-progress"></div></div>
+                <span class="skill-percent">80%</span>
+            </div>
+
+            <!-- React -->
+            <div class="skill-card" data-percent="75">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React JS" class="skill-img">
+                <h4>React JS</h4>
+                <div class="skill-bar"><div class="skill-progress"></div></div>
+                <span class="skill-percent">75%</span>
+            </div>
+
+            <!-- Node -->
+            <div class="skill-card" data-percent="70">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node JS" class="skill-img">
+                <h4>Node JS</h4>
+                <div class="skill-bar"><div class="skill-progress"></div></div>
+                <span class="skill-percent">70%</span>
+            </div>
+
+            <!-- C -->
+            <div class="skill-card" data-percent="70">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" class="skill-img">
+                <h4>C</h4>
+                <div class="skill-bar"><div class="skill-progress"></div></div>
+                <span class="skill-percent">70%</span>
+            </div>
+
+            <!-- Java -->
+            <div class="skill-card" data-percent="75">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" class="skill-img">
+                <h4>Java</h4>
+                <div class="skill-bar"><div class="skill-progress"></div></div>
+                <span class="skill-percent">75%</span>
+            </div>
+
+            <!-- Python -->
+            <div class="skill-card" data-percent="65">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="skill-img">
+                <h4>Python</h4>
+                <div class="skill-bar"><div class="skill-progress"></div></div>
+                <span class="skill-percent">65%</span>
+            </div>
+
+        </div>
+
+        <!-- TOOLS -->
+        <h3 class="skills-subtitle">Tools</h3>
+        <div class="skills-scroll tools-scroll">
+
+            <div class="skill-card tool-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="tool-img">
+                <h4>VS Code</h4>
+            </div>
+
+            <div class="skill-card tool-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA" class="tool-img">
+                <h4>IntelliJ IDEA</h4>
+            </div>
+
+            <div class="skill-card tool-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" class="tool-img">
+                <h4>Firebase</h4>
+            </div>
+
+            <div class="skill-card tool-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" class="tool-img">
+                <h4>Figma</h4>
+            </div>
+
+            <div class="skill-card tool-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="FlutterFlow" class="tool-img">
+                <h4>FlutterFlow</h4>
+            </div>
+
+            <div class="skill-card tool-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL Workbench" class="tool-img">
+                <h4>SQL Workbench</h4>
+            </div>
+
+            <div class="skill-card tool-card">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Google Colab" class="tool-img">
+                <h4>Google Colab</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+       
+<!-- Projects -->
+<section id="projects" class="projects-section">
+    <div class="container">
+        <h2>My Projects</h2>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1509749837427-ac94a2553d0e?auto=format&fit=crop&w=1200&q=80" alt="Railway Ticket Booking">
+
+                </div>
+
+                <div class="project-content">
+                    <h3>Railway Ticket Booking System</h3>
+                    <span class="project-type">Mini Project</span>
+
+                    <p class="project-tools">
+                        <strong>Tools Used:</strong> Java Swing, MySQL, IntelliJ IDEA
+                    </p>
+
+                    <p class="project-desc">
+                        A desktop application that allows users to book train tickets,
+                        manage passenger details, and store data in a MySQL database.
+                        Supports basic CRUD operations with a user-friendly interface.
+                    </p>
+
+                    <a href="https://github.com/yourusername/railway-ticket-booking"
+                       target="_blank"
+                       class="github-btn">
+                        <i data-lucide="github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1200&q=80" alt="Fitness Center Website">
+
+                </div>
+
+                <div class="project-content">
+                    <h3>Fitness Center Website</h3>
+                    <span class="project-type">Self-Started</span>
+
+                    <p class="project-tools">
+                        <strong>Tools Used:</strong> HTML, CSS, JavaScript
+                    </p>
+
+                    <p class="project-desc">
+                        A responsive and interactive website designed for a fitness center,
+                        showcasing services, membership plans, trainer details, and contact
+                        information to improve user engagement and online presence.
+                    </p>
+
+                    <a href="https://github.com/ebinjebaraj/fitness_website"
+                       target="_blank"
+                       class="github-btn">
+                        <i data-lucide="github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80" alt="Diet Planning App">
+
+                </div>
+
+                <div class="project-content">
+                    <h3>Diet Planning & Meal Logging App</h3>
+                    <span class="project-type">Full Stack Project</span>
+
+                    <p class="project-tools">
+                        <strong>Tools Used:</strong> React.js, Node.js, Firebase
+                    </p>
+
+                    <p class="project-desc">
+                        A full-stack web application for diet planning and meal logging.
+                        Users can track meals, plan diets, and store nutrition data using
+                        Firebase as the backend database.
+                    </p>
+
+                    <a href="https://github.com/yourusername/diet-planning-app"
+                       target="_blank"
+                       class="github-btn">
+                        <i data-lucide="github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Certifications -->
+<section id="certifications" class="certifications-section">
+    <div class="container">
+        <h2>Certifications</h2>
+
+        <div class="certifications-scroll">
+
+            <!-- Cloud Computing -->
+            <div class="cert-card">
+                <img
+                    src="https://cdn-icons-png.flaticon.com/512/4149/4149678.png"
+                    alt="Cloud Computing"
+                    class="cert-logo">
+                
+                <h3>Cloud Computing</h3>
+                <a href="#" class="cert-btn">View Certificate</a>
+                
+            </div>
+
+            <!-- Cyber Security -->
+            <div class="cert-card">
+                <img
+                    src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png"
+                    alt="Cyber Security"
+                    class="cert-logo">
+    
+                <h3>Cyber Security</h3>
+                <a href="#" class="cert-btn">View Certificate</a>
+            </div>
+
+            <!-- CCNA -->
+            <div class="cert-card">
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/6/64/Cisco_logo.svg"
+                    alt="CCNA"
+                    class="cert-logo">
+                <h3>CCNA</h3>
+                <a href="#" class="cert-btn">View Certificate</a>
+            </div>
+
+            <!-- MongoDB -->
+            <div class="cert-card">
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg"
+                    alt="MongoDB"
+                    class="cert-logo">
+                <h3>MongoDB</h3>
+                <a href="#" class="cert-btn">View Certificate</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2>Contact</h2>
+    <div class="contact-wrapper">
+
+      <!-- LEFT SIDE (CONTACT BOX WITH HOVER) -->
+      <div class="contact-card">
+        <h3>Contact Information</h3>
+
+        <div class="contact-items">
+
+  <div class="contact-item">
+    <i data-lucide="phone"></i>
+    <a href="tel:+916382187032" class="contact-link">+91 6382187032</a>
+  </div>
+
+  <div class="contact-item">
+    <i data-lucide="mail"></i>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ebinjebaraj2010@example.com"
+   target="_blank"
+   class="contact-link">
+   ebinjebaraj2010@example.com
+</a>
+
+  </div>
+
+  <div class="contact-item">
+    <i data-lucide="linkedin"></i>
+    <a href="https://www.linkedin.com/in/ebinjebaraj2010/" 
+       class="contact-link" 
+       target="_blank" 
+       rel="noopener noreferrer">
+      linkedin.com/in/ebinjebaraj2010
+    </a>
+  </div>
+
+  <div class="contact-item">
+    <i data-lucide="github"></i>
+    <a href="https://github.com/ebinjebaraj" 
+       class="contact-link" 
+       target="_blank" 
+       rel="noopener noreferrer">
+      github.com/ebinjebaraj
+    </a>
+  </div>
+
+</div>
+
+      </div>
+
+      <!-- RIGHT SIDE (TEXT CONTENT) -->
+      <div class="contact-left">
+        <h2>Let's Connect</h2>
+        <p>
+          I'm always excited to collaborate on innovative projects and discuss
+          new opportunities. Feel free to reach out using the contact details
+          provided here — I’ll respond as soon as possible.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<script>
+  lucide.createIcons();
+</script>
+
+
+<footer class="footer">
+    © 2026 Ebin Jebaraj
+</footer>
+
+<script src="script.js"></script>
+
+<!-- Lucide Init (NEW) -->
+<script>
+    lucide.createIcons();
+</script>
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+window.addEventListener("scroll", () => {
+    reveals.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        const triggerPoint = window.innerHeight - 100;
+
+        if (sectionTop < triggerPoint) {
+            section.classList.add("active");
+        }
+    });
+});
+</script>
+<script>
+const skillCards = document.querySelectorAll(".skill-card");
+
+window.addEventListener("scroll", () => {
+    skillCards.forEach(card => {
+        const bar = card.querySelector(".skill-progress");
+        const percent = card.dataset.percent;
+
+        const top = card.getBoundingClientRect().top;
+        if (top < window.innerHeight - 80) {
+            bar.style.width = percent + "%";
+        }
+    });
+});
+</script>
+
+
+
+</body>
+<body>
+
+</html>
